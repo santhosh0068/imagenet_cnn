@@ -1,0 +1,81 @@
+text,label
+"This is the best product I have ever bought, thank you so much!",positive
+"I am extremely happy with your customer service today.",positive
+"Wow, my issue got resolved in two minutes. Amazing support!",positive
+"Thanks a lot, you really made my day better.",positive
+"I love how quickly you responded to my query.",positive
+"Great job, the refund was processed faster than expected.",positive
+"I really appreciate your help, everything works perfectly now.",positive
+"Excellent service, I will definitely recommend you to my friends.",positive
+"This app has made my life so much easier, fantastic work.",positive
+"Thank you for fixing my account issue so quickly, awesome!",positive
+"I'm impressed with how smooth the checkout process was.",positive
+"You guys are amazing, my order arrived earlier than expected.",positive
+"Perfect, exactly what I needed, thanks for the quick response.",positive
+"The new update is fantastic, everything runs so much faster now.",positive
+"I had a wonderful experience shopping with you today.",positive
+"Super happy with the support agent, very polite and helpful.",positive
+"This is awesome, my problem was solved on the first try.",positive
+"Great, the delivery was on time and the packaging was excellent.",positive
+"I'm so glad I chose your service, everything went smoothly.",positive
+"Thank you for the quick turnaround, really appreciate it.",positive
+"This is absolutely terrible, I want a refund right now.",negative
+"I am extremely frustrated, my order still hasn't arrived after two weeks.",negative
+"Your customer service is the worst I have ever experienced.",negative
+"I've been on hold for an hour and no one is helping me.",negative
+"This app keeps crashing every time I try to log in, so annoying.",negative
+"I am very disappointed with the quality of the product I received.",negative
+"Nobody has responded to my email in three days, this is unacceptable.",negative
+"I want to cancel my subscription, this service is a complete waste of money.",negative
+"The agent was so rude to me, I can't believe this happened.",negative
+"I am furious, you charged me twice for the same order.",negative
+"This is ridiculous, I have been trying to fix this for hours with no luck.",negative
+"Terrible experience, the product arrived broken and damaged.",negative
+"I hate that I have to repeat my issue every time I contact support.",negative
+"This is the third time my request has been ignored, very upsetting.",negative
+"I'm so angry, the website deleted my entire order history.",negative
+"Absolutely useless support, nothing gets fixed properly.",negative
+"I regret ever purchasing this, complete waste of my money.",negative
+"This is unacceptable, I demand a full refund immediately.",negative
+"Worst shopping experience ever, I will never buy from you again.",negative
+"Why does this keep happening, I am sick of these constant errors.",negative
+"Can you tell me the status of my order number 12345?",neutral
+"What are your business hours on weekends?",neutral
+"I would like to update my shipping address for future orders.",neutral
+"How do I reset my account password?",neutral
+"Where can I find the return policy for electronics?",neutral
+"Can you confirm if this item is available in size medium?",neutral
+"I need to know how long shipping usually takes to my area.",neutral
+"Please let me know if there are any ongoing discounts.",neutral
+"What payment methods do you accept on your website?",neutral
+"I want to change my delivery date to next Monday.",neutral
+"Could you explain how the loyalty points program works?",neutral
+"Is it possible to track my package in real time?",neutral
+"I need help understanding the warranty terms for this item.",neutral
+"Can you send me an invoice for my last purchase?",neutral
+"What is the process for exchanging a defective item?",neutral
+"I have a question about the subscription plans you offer.",neutral
+"Please clarify the difference between standard and express shipping.",neutral
+"How many items can I add to a single order?",neutral
+"Do you ship internationally, and what are the extra charges?",neutral
+"I'd like to know if there's a mobile app available for this service.",neutral
+"Thank you, but the issue is still not fully resolved, a bit disappointing.",negative
+"It's okay I guess, nothing special but it works.",neutral
+"Not bad, but I expected a little more from the premium plan.",negative
+"I appreciate the effort, though the wait time was too long.",negative
+"The product is fine, does what it says on the box.",neutral
+"Honestly this exceeded my expectations, really well made.",positive
+"I'm fed up with the constant bugs in the latest release.",negative
+"Just checking in to see if there's an update on my ticket.",neutral
+"You guys nailed it this time, no complaints at all.",positive
+"This is so frustrating, the app logged me out again.",negative
+"Could you walk me through the setup process for a new account?",neutral
+"I'm thrilled with how fast my issue was handled today.",positive
+"This is a scam, I never received what I paid for.",negative
+"Not sure what happened, but my discount code isn't working.",neutral
+"Really solid update, the interface feels much cleaner now.",positive
+"I've contacted support five times and still no resolution, very upsetting.",negative
+"Can I get a status update on my refund request from last week?",neutral
+"Everything was smooth from start to finish, thank you!",positive
+"This is infuriating, I was promised a callback that never came.",negative
+"Just wanted to say the delivery guy was really courteous, nice touch.",positive

@@ -1,0 +1,12 @@
+[project]
+name = "sentimental-chatbot"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "numpy>=2.5.1",
+    "openai>=2.45.0",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "streamlit>=1.59.2",
+]
